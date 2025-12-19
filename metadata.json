@@ -1,0 +1,7 @@
+{
+  "name": "Frontier Nexus Intelligence",
+  "description": "An advanced AI-powered agentic workspace for data analysts, researchers, and AI engineers to orchestrate multi-agent workflows, perform deep research, and visualize analytical insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
